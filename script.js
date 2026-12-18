@@ -1,11 +1,11 @@
 "use strict";
 
-// const name = document.querySelector('#name');
-// const LastName = document.querySelector('#LastName');
+const name = document.querySelector('#name');
+const LastName = document.querySelector('#LastName');
 
-// LastName.addEventListener('change', function(){
-//     alert(`User typed: ${name.value} ${LastName.value}`)
-// })
+LastName.addEventListener('change', function(){
+    alert(`User typed: ${name.value} ${LastName.value}`)
+})
 // =========================================================
 const x = [-5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5]
 const y =[];
